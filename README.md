@@ -1,11 +1,10 @@
 # mediawiki-extensions-MobileDetect
-Github mirror of MediaWiki extension MobileDetect - the actual code is hosted with Gerrit (please see https://www.mediawiki.org/wiki/Developer_access for contributing
 
-Die Pflege dieses Forks der MediaWiki-Erweiterung [MobileDetect](https://www.mediawiki.org/wiki/Extension:MobileDetect) wird von WikiMANNia verwaltet.
+Die Pflege dieses Forks der MediaWiki-Erweiterung [MobileDetect](https://wikimannia.org/mediawiki.org/Extension-MobileDetect_(Fork).html) wird von WikiMANNia verwaltet.
 
-The maintenance of this fork of the MediaWiki extension [MobileDetect](https://www.mediawiki.org/wiki/Extension:MobileDetect) is managed by WikiMANNia.
+The maintenance of this fork of the MediaWiki extension [MobileDetect](https://wikimannia.org/mediawiki.org/Extension-MobileDetect_(Fork).html) is managed by WikiMANNia.
 
-El mantenimiento de esta bifurcación de la extensión de MediaWiki [MobileDetect](https://www.mediawiki.org/wiki/Extension:MobileDetect) está gestionado por WikiMANNia.
+El mantenimiento de esta bifurcación de la extensión de MediaWiki [MobileDetect](https://wikimannia.org/mediawiki.org/Extension-MobileDetect_(Fork).html) está gestionado por WikiMANNia.
 
 # Compatibility
 
